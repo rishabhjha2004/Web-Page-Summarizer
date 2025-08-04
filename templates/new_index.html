@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Page Summarizer Chat</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style_new.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="chat-wrapper">
+        <div class="chat-container">
+            <header class="chat-header">
+                <div class="chat-header-info">
+                    <h1>Summarizer Bot</h1>
+                    <p class="status-text">Online</p>
+                </div>
+            </header>
+            <main class="chat-messages" id="chatMessages" aria-live="polite">
+                <!-- Messages will be injected here -->
+            </main>
+            <div class="chat-input-area">
+                <div class="quick-replies" id="quickReplies">
+                    <!-- Quick replies will be injected here -->
+                </div>
+                <footer class="chat-input">
+                    <input type="url" id="urlInput" name="url" placeholder="Paste a webpage URL here..." required>
+                    <button id="summarizeBtn" aria-label="Send Message">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </footer>
+            </div>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='js/script_new.js') }}"></script>
+</body>
+</html> 

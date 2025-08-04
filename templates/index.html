@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Page Summarizer Chat</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="chat-container">
+        <header class="chat-header">
+            <h1>Web Page Summarizer</h1>
+            <div class="status">Online</div>
+        </header>
+        <main class="chat-messages" id="chatMessages" aria-live="polite">
+            <article class="message bot-message">
+                Hello! I can help you summarize any web page. Just paste a URL below and I'll create a summary for you.
+            </article>
+        </main>
+        <div class="loading" id="loading" role="status">
+            <div class="typing-indicator">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+            <div class="progress-text" id="progressText">Fetching webpage...</div>
+        </div>
+        <div class="error" id="error" role="alert"></div>
+        <footer class="chat-input">
+            <label for="urlInput" class="visually-hidden">Webpage URL</label>
+            <input type="url" id="urlInput" name="url" placeholder="Paste a webpage URL here..." required>
+            <button id="summarizeBtn">Summarize</button>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

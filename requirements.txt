@@ -1,0 +1,6 @@
+flask==2.3.3
+werkzeug==2.3.7
+requests==2.26.0
+beautifulsoup4==4.9.3
+torch==2.6.0
+transformers==4.40.0
